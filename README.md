@@ -1,0 +1,1 @@
+VERY simple heat index provider from temperature and humidity detection via DHT11 sensors connected to an Arduino UNO board. Live hardware is connected to a display to show temperature and humidity, and 3 LED bulbs (greem, yellow and red) to show comfort level (MODERATE,COMFORTABLE or UNCOMFORTABLE).
